@@ -11,7 +11,7 @@
 
 ### Tools & Environment
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Windows_11-0078D6?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11" />
@@ -24,8 +24,14 @@
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Austin-wzd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Austin-wzd&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+  <br />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Austin-wzd&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak Stats" />
 </div>
 
 ### Beyond Code
 
 - 🎮 Technical Minecraft (Java mods & redstone automation) · Competitive FPS · Table Tennis
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:24283b&height=90&section=footer" alt="Footer Banner" />
+</div>
