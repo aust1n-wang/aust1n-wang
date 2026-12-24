@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:24283b&height=140&section=header&text=Hi,%20I'm%20Austin%20(Zedong)&fontSize=34&fontColor=c0caf5&animation=fadeIn&fontAlignY=42" alt="Header Banner" />
+</div>
 
-<!--
-**Austin-wzd/Austin-wzd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+- 🎓 First-year **Computer Science** undergraduate at the **University of Calgary** (`Calgary, AB`)
+- 🎯 Exploring **Software Engineering**, **Artificial Intelligence**, and **Quantitative Data**
+- 📐 Current coursework foundation: Programming, Calculus, Probability & Statistics, Linear Algebra, and Discrete Mathematics
+- ⚙️ Daily environment: **macOS & Windows 11** dual-laptop workflow, Git/GitHub, and **Docker**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & Environment
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Windows_11-0078D6?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11" />
+  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
+
+### GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Austin-wzd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Austin-wzd&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+</div>
+
+### Beyond Code
+
+- 🎮 Technical Minecraft (Java mods & redstone automation) · Competitive FPS · Table Tennis
