@@ -12,12 +12,22 @@
 ### Tools & Environment
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Windows_11-0078D6?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11" />
   <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
+
+### Featured Projects
+
+*Built in **Python** during Fall 2026 (CPSC 231).*
+
+- **Text Analysis & Word Frequency Reporter** *(Pair project)* — Parses multi-paragraph `.in` text files into paragraphs and sentences, strips punctuation to count words and track frequencies, detects tied most-frequent words, and exports a formatted `.out` summary report without global state.
+- **Image Blending Tool** *(Pair project)* — Pixel-level image manipulation program built with `SimpleGraphics` supporting three modes: full-image blending, horizontal transition strips, and vertical transition strips via RGB channel averaging.
+- **Menu-Driven Chart Generator** *(Pair project)* — Interactive `SimpleGraphics` CLI tool for creating customizable **pie charts** (auto-calculating final sector, color-coded legend) and **bar charts** (configurable gridlines, axes, labels, and randomized colors).
+- **Dynamic Bar Chart Visualizer** *(Solo project)* — First graphics project using `SimpleGraphics` to render a custom-positioned 3-bar chart with user-defined values, colors, origin point, labeled axes, and arrows.
 
 ### GitHub Overview
 
