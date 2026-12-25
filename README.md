@@ -26,10 +26,11 @@
 
 ### Featured Projects
 
-*Built in **Python** during Fall 2026 (CPSC 231) · [View full repository](https://github.com/aust1n-wang/cpsc-231-python-projects)*
+*A mix of personal workflow setups and Fall 2026 Python coursework.*
 
 | Project | Type & Stack | Summary |
 | :--- | :--- | :--- |
+| **[Dual-Laptop AirPods Audio Routing](https://github.com/aust1n-wang/dual-laptop-airpods-audiorelay)** | Solo · AudioRelay · Win11 / macOS | Streams Windows 11 system audio to a MacBook over LAN/USB so one pair of AirPods works seamlessly across both laptops without re-pairing. |
 | **[Text Analysis & Word Frequency Reporter](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment4_text_analysis.py)** | Pair · Python Stdlib | Parses `.in` files into paragraphs/sentences, tracks word frequencies, detects ties, and writes formatted `.out` reports without global state. |
 | **[Image Blending Tool](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment3_image_blending.py)** | Pair · `SimpleGraphics` | Pixel-level RGB averaging with full-image, horizontal-strip, and vertical-strip blending modes. |
 | **[Menu-Driven Chart Generator](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment2_chart_generator.py)** | Pair · `SimpleGraphics` | Interactive CLI for customizable pie charts (auto-balanced final sector + legend) and bar charts (configurable gridlines & axes). |
