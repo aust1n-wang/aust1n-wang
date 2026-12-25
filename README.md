@@ -40,7 +40,7 @@
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=aust1n-wang&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aust1n-wang&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aust1n-wang&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
   <br />
   <img height="165" src="https://streak-stats.demolab.com/?user=aust1n-wang&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak Stats" />
 </div>
