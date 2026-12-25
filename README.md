@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:24283b&height=140&section=header&text=Hi,%20I'm%20Austin%20(Zedong)&fontSize=34&fontColor=c0caf5&animation=fadeIn&fontAlignY=42" alt="Header Banner" />
 </div>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aust1n-wang&color=7aa2f7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
 ### About Me
 
 - 🎓 First-year **Computer Science** undergraduate at the **University of Calgary** (`Calgary, AB`)
@@ -22,17 +26,19 @@
 
 ### Featured Projects
 
-*Built in **Python** during Fall 2026 (CPSC 231) — view all source files in [`cpsc-231-python-projects`](https://github.com/aust1n-wang/cpsc-231-python-projects).*
+*Built in **Python** during Fall 2026 (CPSC 231) · [View full repository](https://github.com/aust1n-wang/cpsc-231-python-projects)*
 
-- **[Text Analysis & Word Frequency Reporter](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment4_text_analysis.py)** *(Pair project)* — Parses multi-paragraph `.in` text files into paragraphs and sentences, strips punctuation to count words and track frequencies, detects tied most-frequent words, and exports a formatted `.out` summary report without global state.
-- **[Image Blending Tool](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment3_image_blending.py)** *(Pair project)* — Pixel-level image manipulation program built with `SimpleGraphics` supporting three modes: full-image blending, horizontal transition strips, and vertical transition strips via RGB channel averaging.
-- **[Menu-Driven Chart Generator](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment2_chart_generator.py)** *(Pair project)* — Interactive `SimpleGraphics` CLI tool for creating customizable **pie charts** (auto-calculating final sector, color-coded legend) and **bar charts** (configurable gridlines, axes, labels, and randomized colors).
-- **[Dynamic Bar Chart Visualizer](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment1_dynamic_bar_chart.py)** *(Solo project)* — First graphics project using `SimpleGraphics` to render a custom-positioned 3-bar chart with user-defined values, colors, origin point, labeled axes, and arrows.
+| Project | Type & Stack | Summary |
+| :--- | :--- | :--- |
+| **[Text Analysis & Word Frequency Reporter](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment4_text_analysis.py)** | Pair · Python Stdlib | Parses `.in` files into paragraphs/sentences, tracks word frequencies, detects ties, and writes formatted `.out` reports without global state. |
+| **[Image Blending Tool](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment3_image_blending.py)** | Pair · `SimpleGraphics` | Pixel-level RGB averaging with full-image, horizontal-strip, and vertical-strip blending modes. |
+| **[Menu-Driven Chart Generator](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment2_chart_generator.py)** | Pair · `SimpleGraphics` | Interactive CLI for customizable pie charts (auto-balanced final sector + legend) and bar charts (configurable gridlines & axes). |
+| **[Dynamic Bar Chart Visualizer](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment1_dynamic_bar_chart.py)** | Solo · `SimpleGraphics` | Renders a custom-positioned 3-bar chart with user-defined values, colors, origin point, labeled axes, and arrows. |
 
 ### GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aust1n-wang&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aust1n-wang&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aust1n-wang&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
   <br />
   <img height="165" src="https://streak-stats.demolab.com/?user=aust1n-wang&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak Stats" />
