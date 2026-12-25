@@ -40,7 +40,7 @@
 
 ### Beyond Code
 
-- 🎮 Technical Minecraft (Java mods & redstone automation) · Competitive FPS · Table Tennis
+- ✈️ Travel · ♟️ Chess · Technical Minecraft (Java mods & redstone automation) · Competitive FPS · Table Tennis
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:24283b&height=90&section=footer" alt="Footer Banner" />
