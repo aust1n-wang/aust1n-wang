@@ -30,7 +30,7 @@
 
 | Project | Type & Stack | Summary |
 | :--- | :--- | :--- |
-| **[Dual-Laptop AirPods Audio Routing](https://github.com/aust1n-wang/dual-laptop-airpods-audiorelay)** | Solo · AudioRelay · Win11 / macOS | Streams Windows 11 system audio to a MacBook over LAN/USB so one pair of AirPods works seamlessly across both laptops without re-pairing. |
+| **[Dual-Laptop AirPods Audio Routing](https://github.com/aust1n-wang/dual-laptop-airpods-audiorelay)** | Solo · AudioRelay · Win11 / macOS | Streams Windows 11 audio (via Virtual output) to a MacBook over direct Ethernet for low-latency AirPods playback (with optional macOS Multi-Output Device). |
 | **[Text Analysis & Word Frequency Reporter](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment4_text_analysis.py)** | Pair · Python Stdlib | Parses `.in` files into paragraphs/sentences, tracks word frequencies, detects ties, and writes formatted `.out` reports without global state. |
 | **[Image Blending Tool](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment3_image_blending.py)** | Pair · `SimpleGraphics` | Pixel-level RGB averaging with full-image, horizontal-strip, and vertical-strip blending modes. |
 | **[Menu-Driven Chart Generator](https://github.com/aust1n-wang/cpsc-231-python-projects/blob/main/assignment2_chart_generator.py)** | Pair · `SimpleGraphics` | Interactive CLI for customizable pie charts (auto-balanced final sector + legend) and bar charts (configurable gridlines & axes). |
