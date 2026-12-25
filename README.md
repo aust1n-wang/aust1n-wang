@@ -22,12 +22,12 @@
 
 ### Featured Projects
 
-*Built in **Python** during Fall 2026 (CPSC 231).*
+*Built in **Python** during Fall 2026 (CPSC 231) — view all source files in [`cpsc-231-python-projects`](https://github.com/Austin-wzd/cpsc-231-python-projects).*
 
-- **Text Analysis & Word Frequency Reporter** *(Pair project)* — Parses multi-paragraph `.in` text files into paragraphs and sentences, strips punctuation to count words and track frequencies, detects tied most-frequent words, and exports a formatted `.out` summary report without global state.
-- **Image Blending Tool** *(Pair project)* — Pixel-level image manipulation program built with `SimpleGraphics` supporting three modes: full-image blending, horizontal transition strips, and vertical transition strips via RGB channel averaging.
-- **Menu-Driven Chart Generator** *(Pair project)* — Interactive `SimpleGraphics` CLI tool for creating customizable **pie charts** (auto-calculating final sector, color-coded legend) and **bar charts** (configurable gridlines, axes, labels, and randomized colors).
-- **Dynamic Bar Chart Visualizer** *(Solo project)* — First graphics project using `SimpleGraphics` to render a custom-positioned 3-bar chart with user-defined values, colors, origin point, labeled axes, and arrows.
+- **[Text Analysis & Word Frequency Reporter](https://github.com/Austin-wzd/cpsc-231-python-projects/blob/main/assignment4_text_analysis.py)** *(Pair project)* — Parses multi-paragraph `.in` text files into paragraphs and sentences, strips punctuation to count words and track frequencies, detects tied most-frequent words, and exports a formatted `.out` summary report without global state.
+- **[Image Blending Tool](https://github.com/Austin-wzd/cpsc-231-python-projects/blob/main/assignment3_image_blending.py)** *(Pair project)* — Pixel-level image manipulation program built with `SimpleGraphics` supporting three modes: full-image blending, horizontal transition strips, and vertical transition strips via RGB channel averaging.
+- **[Menu-Driven Chart Generator](https://github.com/Austin-wzd/cpsc-231-python-projects/blob/main/assignment2_chart_generator.py)** *(Pair project)* — Interactive `SimpleGraphics` CLI tool for creating customizable **pie charts** (auto-calculating final sector, color-coded legend) and **bar charts** (configurable gridlines, axes, labels, and randomized colors).
+- **[Dynamic Bar Chart Visualizer](https://github.com/Austin-wzd/cpsc-231-python-projects/blob/main/assignment1_dynamic_bar_chart.py)** *(Solo project)* — First graphics project using `SimpleGraphics` to render a custom-positioned 3-bar chart with user-defined values, colors, origin point, labeled axes, and arrows.
 
 ### GitHub Overview
 
